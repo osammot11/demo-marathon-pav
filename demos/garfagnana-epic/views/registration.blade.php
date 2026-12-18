@@ -7,9 +7,8 @@
 @endphp
 <main id="content" class="registration-page"><div class="container registration-shell">
     <div class="registration-heading">
-        <a class="back-link dark-link" href="{{ route($routePrefix.'race', ['demo' => $demoSlug, 'race' => $race['slug']]) }}">← {{ $t('reg_back') }}</a>
-        <p class="eyebrow dark">{{ $t('reg_kicker') }} / {{ $race['name'] }}</p>
-        <h1>{{ $t('reg_h1') }} <em>{{ $t('reg_h2') }}</em></h1>
+        <a class="back-link dark-link" href="{{ route($routePrefix.'race', ['demo' => $demoSlug, 'race' => $race['slug']]) }}">{{ $t('reg_back') }}</a>
+        <h1>{{ $t('reg_h1') }}</h1>
         <p>{{ $registrationOpen ? $t('reg_open_intro') : $t('reg_intro') }}</p>
     </div>
     <div class="registration-layout">
@@ -19,9 +18,9 @@
             @include('demo.registration-fields')
         </div>
         <aside class="registration-aside">
-            <span class="aside-label">{{ $t('reg_selected') }}</span>
-            <strong>{{ $race['km'] }} <small>{{ strtoupper($t('miles')) }}</small></strong>
+            <p class="aside-label">{{ $t('reg_selected') }}</p>
             <h3>{{ $race['name'] }}</h3>
+            <p>{{ $race['km'] }} km, {{ $race['dplus'] }} m D+</p>
             <p>{{ $race['line'] }}</p>
             <div class="aside-rule"></div>
             <div class="aside-row"><span>{{ $t('race_when') }}</span><b>{{ $race['when'] }}</b></div>

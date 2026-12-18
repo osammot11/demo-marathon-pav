@@ -54,6 +54,12 @@ Sul server la variabile non c'è e vale la data vera. Prima del 7 gennaio 2027 v
 - Date 2027 di EPIC Winter ed EPIC Trail Winter: non annunciate, quindi nessuna quota.
 - Orario e luogo del ritiro pettorali: non trovati sul sito, non inventati.
 
+## Design
+
+- Estetica ispirata a https://day1-run.webflow.io/ (scelta di Tommaso, 18/12/2026): fondo quasi nero, Outfit per testi e titoli, IBM Plex Mono solo per le etichette dei dati, linee sottili, barra fissa "Iscrizioni" in basso con il conto alla rovescia.
+- Del marchio Garfagnana EPIC restano logo, foto e il verde `#42b63c` come unico accento. Il sito ufficiale usa invece Roboto Condensed maiuscolo.
+- Rispetta le regole anti "aspetto AI" di `CLAUDE.md` (niente frecce, puntini, eyebrow, card ovunque, bordi colorati, blur).
+
 ## Struttura
 
 - `manifest.php` — gare, quote, requisiti di iscrizione. Carica `support.php`.

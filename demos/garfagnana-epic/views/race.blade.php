@@ -19,16 +19,15 @@
 <main id="content">
     <section class="race-hero" style="--hero-image:url('{{ $img($race['image']) }}')">
         <div class="container">
-            <a class="back-link" href="{{ $homeUrl }}#eventi">← {{ $t('back_events') }}</a>
-            <p class="eyebrow">{{ $race['eyebrow'] }} · {{ $race['when'] }}</p>
+            <a class="back-link" href="{{ $homeUrl }}#eventi">{{ $t('back_events') }}</a>
             <h1>{{ $race['name'] }}</h1>
             <p class="hero-lead">{{ $race['line'] }}</p>
-            <div class="hero-actions"><a class="button" href="{{ $regUrl }}">{{ $registrationOpen ? $t('race_enter') : $t('race_registration') }} →</a>
+            <div class="hero-actions"><a class="button" href="{{ $regUrl }}">{{ $registrationOpen ? $t('race_enter') : $t('race_registration') }}</a>
             @if($isEpic)<a class="button button-ghost" href="{{ $raceUrl($slug === 'epic-tenda' ? 'epic-ostello' : 'epic-tenda') }}">{{ $t('race_other_option') }}</a>@endif</div>
         </div>
     </section>
     <div class="race-facts"><div class="container race-facts-inner">
-        <div><span>{{ $t('race_distance') }}</span><strong>{{ $race['km'] }} {{ $t('miles') }} <small>{{ $race['dplus'] }} {{ $t('dplus') }}</small></strong></div>
+        <div><span>{{ $t('race_distance') }}</span><strong>{{ $race['km'] }} km, {{ $race['dplus'] }} m D+</strong></div>
         <div><span>{{ $t('race_when') }}</span><strong>{{ $race['when'] }}</strong></div>
         <div><span>{{ $t('race_start') }}</span><strong>{{ $race['start'] }}</strong></div>
         <div><span>{{ $t('race_current') }}</span><strong>{{ $money($registrationPrice) }}</strong></div>
@@ -36,7 +35,6 @@
 
     <section class="section container race-detail">
         <div>
-            <p class="eyebrow dark">{{ $t('race_details') }}</p>
             <h2>{{ $race['place'] }}</h2>
             <p class="detail-lead">{{ $race['description'] }}</p>
             <h3>{{ $t('race_included') }}</h3>
@@ -44,10 +42,10 @@
             @if(! empty($race['not_included']))<h3>{{ $t('race_not_included') }}</h3><ul class="plain-list">@foreach($race['not_included'] as $item)<li>{{ $item }}</li>@endforeach</ul>@endif
             <h3>{{ $t('race_requirements') }}</h3>
             <ul class="plain-list">@foreach($race['requirements'] as $item)<li>{{ $item }}</li>@endforeach</ul>
-            <a class="button" href="{{ $regUrl }}">{{ $registrationOpen ? $t('race_enter') : $t('race_registration') }} →</a>
+            <a class="button" href="{{ $regUrl }}">{{ $registrationOpen ? $t('race_enter') : $t('race_registration') }}</a>
         </div>
-        <aside class="detail-panel">
-            <p class="eyebrow dark">{{ $t('race_seats_title') }}</p>
+        <aside class="detail-aside">
+            <h3>{{ $t('race_seats_title') }}</h3>
             @if($left === null)
                 <p class="big-number small">{{ $t('card_unlimited') }}</p>
             @else
@@ -58,21 +56,21 @@
             @endif
             <div class="registration-fact"><span>{{ $t('race_status') }}</span><strong>{{ $statusText }}</strong></div>
             @if(isset($live['prices'][$slug]) && $slug !== 'epic-kids')
-                <p class="eyebrow dark">{{ $t('race_quotes') }}</p>
-                <ul class="tier-list">@foreach($live['prices'][$slug] as $i => $p)<li class="{{ $i === $ti ? 'is-current' : '' }}"><span>{{ $t('tier_short')[$i] }}</span><b>{{ $money($p) }}</b></li>@endforeach</ul>
+                <h3>{{ $t('race_quotes') }}</h3>
+                <table class="price-table">@foreach($live['prices'][$slug] as $i => $p)<tr class="{{ $i === $ti ? 'is-current' : '' }}"><th scope="row">{{ $t('tier_short')[$i] }}</th><td>{{ $money($p) }}</td></tr>@endforeach</table>
             @endif
         </aside>
     </section>
 
-    <section class="section-light"><div class="container">
-        <p class="eyebrow dark">{{ $t('race_other_events') }}</p>
-        <div class="other-race-grid">
+    <section class="section container rule-top other-events">
+        <h2>{{ $t('race_other_events') }}</h2>
+        <ul>
             @foreach(['epic-tenda', 'epic-day', 'epic-trail', 'epic-kids'] as $other)
                 @if($other !== $slug && ! ($isEpic && $other === 'epic-tenda'))
-                    <a href="{{ $raceUrl($other) }}"><span>{{ $races[$other]['km'] }} {{ $t('miles') }}</span><strong>{{ $races[$other]['short'] }}</strong><b>→</b></a>
+                    <li><a href="{{ $raceUrl($other) }}">{{ $races[$other]['short'] }}</a> <span>{{ $races[$other]['when'] }}, {{ $races[$other]['km'] }} km</span></li>
                 @endif
             @endforeach
-        </div>
-    </div></section>
+        </ul>
+    </section>
 </main>
 @endsection
