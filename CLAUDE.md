@@ -33,3 +33,20 @@ Tommaso ha bocciato la demo Garfagnana EPIC perché "si vede che è fatta con l'
 - Pulsanti: un'azione principale per blocco, testo chiaro ("Iscriviti", "Dettagli e iscrizione").
 - Riferimento estetico apprezzato da Tommaso: https://day1-run.webflow.io/ (fondo quasi nero, sans geometrica in minuscolo, titoli grandi con spaziatura stretta, linee sottili, etichette mono solo nei dati, barra fissa con la prossima iscrizione). Usalo come direzione quando il marchio dell'evento lo permette; la demo `demos/garfagnana-epic/` è il primo esempio.
 - Prima di consegnare: `grep` sui file della demo per `→ ← ↗ ·`, `eyebrow`, `border-left`, `blur`, `real`/`reale`, `<em>` nei titoli.
+
+## Spaziature: niente elementi attaccati
+
+Nella demo Garfagnana EPIC Tommaso ha trovato padding mancanti ed elementi attaccati. Regole da rispettare in ogni demo:
+
+- **Intestazioni (hero) delle pagine interne:** il sottotitolo non tocca i pulsanti. Almeno 24-28px tra il testo e il gruppo di pulsanti. Se una regola azzera il margine del sottotitolo nella home, non deve valere anche per le altre intestazioni.
+- **Allineamento:** il contenuto delle pagine interne parte dallo stesso margine sinistro dell'intestazione. Per limitare la larghezza del testo limita i figli (`.narrow-block > * { max-width }`), non centrare il contenitore.
+- **Titoli dentro una sezione:** un H2 che segue un paragrafo, una tabella o un elenco ha spazio sopra (circa 48-56px). Nelle pagine interne i titoli non sono grandi quanto quelli delle sezioni della home.
+- **Modulo di iscrizione condiviso:** i partial in `resources/views/demo` non hanno spazi propri, quindi vanno dati dal CSS della demo:
+  - spazio sopra il blocco requisiti (`.eligibility-fields`) e tra il suo titolo e i campi;
+  - spazio verticale tra le righe di `.form-grid` (almeno 16-18px) e attorno all'etichetta "Gara";
+  - "Fino a 10 partecipanti" separato dal pulsante "Aggiungi un partecipante";
+  - spazio attorno a codice sconto, blocco pagamento, consenso privacy e pulsante finale;
+  - righe di riepilogo (`.registration-fact`) senza margini che si sommano.
+- **Frecce del modulo condiviso:** il partial aggiunge `↗` al pulsante di pagamento e al link privacy. Finché non si corregge il codice condiviso, toglile dal JavaScript della demo.
+- **Barra fissa in basso:** se c'è, l'intestazione della home ha abbastanza spazio sotto perché la barra non copra i pulsanti.
+- **Come verificare:** nel browser, a 1280px e a 375px, guarda home, pagina evento, iscrizione (anche con due partecipanti), pagine interne e checkout. Uno script che misura lo spazio tra elementi fratelli aiuta: tutto ciò che sta sotto i 10-12px va guardato a occhio.
