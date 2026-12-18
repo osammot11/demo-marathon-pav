@@ -34,3 +34,11 @@
   };
   if (render()) setInterval(render, 30000);
 })();
+
+// Il modulo condiviso aggiunge "↗" al pulsante di pagamento e al link privacy: in questa demo niente frecce (regole in CLAUDE.md).
+(() => {
+  document.querySelectorAll('.form-submit, .check-line a').forEach(el => {
+    el.childNodes.forEach(node => { if (node.nodeType === 3) node.textContent = node.textContent.replace(/\s*↗\s*$/, ''); });
+    el.querySelectorAll('span').forEach(span => { if (span.textContent.trim() === '↗') span.remove(); });
+  });
+})();
