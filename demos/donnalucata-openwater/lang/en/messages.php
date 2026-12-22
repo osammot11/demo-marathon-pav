@@ -1,0 +1,153 @@
+<?php
+
+return [
+    'meta_description' => 'Water Sun Openwater in Donnalucata, Sicily: 4 km, nautical mile and combined entry. Courses, schedule and fee payment by card or guided bank transfer.',
+    'demo_banner' => 'Demo prepared for ASD Water Sun Comiso, with test payments.', 'demo_banner_link' => 'What changes for you',
+    'test_mode_label' => 'Demo with test payment', 'nav_main' => 'Main navigation', 'nav_races' => 'Races', 'nav_program' => 'Schedule', 'nav_rules' => 'Rules', 'nav_pay' => 'Pay the fee', 'nav_office' => 'Race office', 'nav_contact' => 'Contact',
+    'menu_open' => 'Open menu', 'menu_close' => 'Close menu', 'language_label' => 'Switch to Italian',
+
+    'hero_title' => 'Water Sun Openwater', 'hero_title_2' => 'In the sea at Donnalucata',
+    'hero_lead' => 'The swim takes place in front of the Sabir Beach Club: 4 km in the morning, the nautical mile in the afternoon. The organisers will announce the 2027 date.',
+    'hero_cta' => 'Pay the fee', 'hero_cta2' => 'See the courses',
+
+    'tour_title' => 'For the Water Sun race office',
+    'tour_lead' => 'Entries stay on the FIN portal. This demo shows the part you do by hand today: knowing who has paid, for which race and in what order.',
+    'tour_steps' => [
+        ['bonifico', 'Try paying by bank transfer', 'Play the part of a club: pick swimmers and races, and the QR code with amount and reference builds itself.'],
+        ['segreteria', 'Open the race office', 'Load the sample bank statement and watch transfers match the swimmers, including yours.'],
+        ['cosa-cambia', 'Compare it with today', 'A summary of what changes, what stays the same and what is only simulated in this demo.'],
+    ],
+
+    'races_title' => 'Two races on the same day',
+    'races_lead' => 'The course is a triangle marked by three compulsory buoys, starting and finishing in front of the Sabir Beach Club.',
+    'lbl_distance' => 'Distance', 'lbl_laps' => 'Laps', 'lbl_start' => 'Start', 'lbl_fee' => 'Fee', 'lbl_left' => 'Places left', 'lbl_date' => 'Date',
+    'of' => 'of', 'soldout' => 'Sold out', 'race_link' => 'Race details', 'date_tbd' => 'To be announced',
+    'combo_title' => 'Combined entry, 4 km and mile',
+    'combo_text' => 'Swimmers who enter both races pay €45 instead of €60, and the pasta party is included.',
+    'combo_link' => 'Combined entry details',
+
+    'pay_title' => 'How to pay the fee',
+    'pay_steps' => [
+        ['The club enters its swimmers on the FIN portal', 'This step is the same as always and is done by the club representative.'],
+        ['Then it pays the fees here', 'Choose the swimmers and the races. A single payment covers the whole team.'],
+        ['Places follow the order of payment', 'As the rules state, priority goes by the order in which payments arrive.'],
+    ],
+    'pay_transfer' => 'Pay by bank transfer', 'pay_card' => 'Pay by card',
+    'pay_note' => 'Cash is not accepted at the venue.',
+
+    'program_title' => 'Race day schedule',
+    'program_lead' => 'Times from the 14 June 2026 edition, at the Sabir Beach Club in viale della Repubblica.',
+    'program' => [
+        ['4 km, 3rd Trofeo Water Sun', [['08:30', 'Check-in opens, the race office closes at 09:15'], ['09:30', 'Technical briefing'], ['10:00', 'Start'], ['12:30', 'Prize giving']]],
+        ['Mile, 3rd Trofeo Sabir', [['13:30', 'Check-in opens, the race office closes at 14:15'], ['14:30', 'Technical briefing'], ['15:00', 'Start'], ['16:30', 'Prize giving']]],
+    ],
+
+    'faq_title' => 'Frequently asked questions',
+    'faq' => [
+        ['Do I still need to enter on the FIN portal?', 'Yes. The club enters its swimmers on the national FIN portal. Only the fee is paid here.'],
+        ['Can a club pay for all its swimmers?', 'Yes, with a single payment. For a bank transfer you add the swimmers one below the other and there is still one reference.'],
+        ['Is the fee refunded if a swimmer does not show up?', 'No. The rules state that the fee is due even in case of absence and is not refunded.'],
+        ['Who can take part?', 'Competitive swimmers from Esordienti A upwards and all masters categories, with a FIN open water licence. Foreign swimmers follow the requirements listed in the rules.'],
+        ['What do masters need in the water?', 'A safety buoy in a clearly visible colour.'],
+    ],
+    'place_title' => 'Donnalucata, near Scicli', 'place_text' => 'Meet at the Sabir Beach Club in viale della Repubblica. Catania Fontanarossa airport is 140 km away.',
+
+    'back_races' => 'All races', 'race_pay' => 'Pay the fee', 'race_course' => 'The course', 'race_timetable' => 'Times', 'race_included' => 'Included in the fee', 'race_need' => 'What you need',
+    'race_seats' => 'Places left', 'race_seats_note' => 'The number drops with every recorded payment. At 250 entries the race closes by itself. In this demo the count starts from zero.',
+    'race_fee_note' => 'Fees from the 2026 edition.', 'race_others' => 'Other races',
+    'included' => ['Event gadget', 'Timing with two chips, to be returned at the finish'], 'included_combo' => 'Pasta party',
+    'needs' => ['Entry made by your club on the FIN portal', 'FIN open water licence, to be shown at check-in', 'Safety buoy for masters'],
+
+    'reg_title' => 'Pay the fee by card', 'reg_lead' => 'One payment for all the swimmers you add. In this demo the card is a test card and nothing is charged.',
+    'reg_closed_lead' => 'There are no places left for this race.', 'reg_back' => 'Back to the race', 'reg_form_title' => 'Swimmers', 'reg_selected' => 'Your choice',
+    'reg_alt_title' => 'Prefer a bank transfer?', 'reg_alt_text' => 'IBAN, amount and reference are ready for you, with a QR code to scan with your banking app. It is the easier way for clubs with many swimmers.', 'reg_alt_link' => 'Switch to bank transfer',
+    'reg_fin_note' => 'Remember that your club must enter you on the FIN portal.',
+    'reg_base_price' => 'Fee', 'reg_total_price' => 'Total', 'reg_discount_code' => 'Discount code (optional)', 'reg_payment' => 'Payment', 'reg_stripe' => 'Test card',
+    'reg_privacy' => 'I have read the privacy notice and the rules.', 'footer_privacy' => 'Privacy', 'reg_pay' => 'Go to payment', 'reg_closed_button' => 'Race full',
+    'demo_data_notice' => 'Use made-up names. The payment is a test and no email is sent.',
+    'reg_eligibility_title' => 'Licence', 'reg_membership_type' => 'Federation', 'reg_membership_placeholder' => 'Select', 'reg_membership_none' => 'No licence', 'reg_membership_number' => 'FIN licence number',
+    'reg_non_member_supplement' => 'Supplement', 'reg_medical_certificate' => 'Medical certificate', 'reg_medical_expiry' => 'Expiry date', 'reg_medical_hint' => 'PDF, JPG or PNG.', 'reg_medical_attestation' => 'I confirm the certificate is valid.',
+    'reg_shuttle_title' => 'Shuttle', 'reg_shuttle_intro' => 'Do you need the shuttle?', 'reg_shuttle_yes' => 'Yes', 'reg_shuttle_no' => 'No',
+    'form_labels' => ['first_name' => 'First name', 'last_name' => 'Last name', 'dob' => 'Date of birth', 'city' => 'Swimming club', 'email' => 'Email', 'phone' => 'Phone (optional)'],
+
+    'checkout_order' => 'Order', 'checkout_payment_title' => 'Complete the payment', 'checkout_payment_intro' => 'Use a Stripe test card: nothing is charged.',
+    'checkout_participants' => 'Swimmers', 'checkout_total' => 'Total', 'checkout_pay' => 'Pay', 'checkout_processing' => 'Processing payment…', 'checkout_back' => 'Back to the race',
+    'checkout_error' => 'Payment failed. Check your details and try again.', 'checkout_pending' => 'The payment is being processed. Check back later for confirmation.', 'checkout_success' => 'Fee paid',
+    'test_success' => 'Test payment completed', 'checkout_thanks' => 'Thank you for trying the Donnalucata Openwater demo.', 'checkout_review_title' => 'Payment received',
+    'checkout_review_text' => 'The fee is paid. The race office checks the licence against the FIN portal, then the receipt becomes available.', 'checkout_review_status' => 'Licence to be checked',
+    'checkout_entry_status' => 'Status', 'checkout_ticket_view' => 'View receipt', 'checkout_tickets' => 'Your fees', 'checkout_download' => 'Download PDF', 'checkout_cancel' => 'Payment not completed',
+    'checkout_cancel_text' => 'The fee is not paid yet. You can try again with the test card.', 'checkout_retry' => 'Try again',
+
+    'bt_title' => 'Pay by bank transfer', 'bt_lead' => 'Enter the club and the swimmers already entered on the FIN portal. Amount, reference and QR code update as you type.',
+    'bt_team' => 'Club', 'bt_athletes' => 'Swimmers and races', 'bt_name' => 'Full name', 'bt_race' => 'Race', 'bt_add' => 'Add a swimmer', 'bt_remove' => 'Remove',
+    'bt_ready' => 'The transfer is ready', 'bt_scan' => 'Scan the code with your banking app: IBAN, amount and reference fill in by themselves.',
+    'bt_payee' => 'Payee', 'bt_iban' => 'Sample IBAN', 'bt_amount' => 'Amount', 'bt_reason' => 'Reference', 'bt_copy' => 'Copy', 'bt_copied' => 'Copied',
+    'bt_fake' => 'The IBAN is made up and belongs to no bank. Do not send this transfer.',
+    'bt_register' => 'Save and open the race office', 'bt_register_note' => 'The data stays in this browser only. Use made-up names.',
+    'bt_why_title' => 'Why the reference is enough', 'bt_why' => 'The code in the reference identifies the whole order: club, swimmers and races. Payers do not have to type names and races or send a receipt.',
+
+    'of_title' => 'Race office', 'of_lead' => 'This is what you would see. Clubs, swimmers and transactions are made up.',
+    'of_load' => 'Load the sample bank statement', 'of_reset' => 'Start again', 'of_csv' => 'Download the list as CSV',
+
+    'ch_title' => 'What changes for you', 'ch_lead' => 'The comparison starts from the 2026 rules: entries on the FIN portal, fees by bank transfer, priority by order of payment.',
+    'ch_today' => 'Today', 'ch_new' => 'With the system', 'ch_topic' => 'Step',
+    'ch_rows' => [
+        ['Race entry', 'The club does it on the FIN portal.', 'It stays the same, on the FIN portal.'],
+        ['Transfer reference', 'The payer types it, with race and swimmer name.', 'It is already filled in, with a unique code for each order.'],
+        ['Who has paid and for what', 'You read the bank statement and look for each swimmer.', 'You load the bank statement and the matching is done.'],
+        ['Clubs with many swimmers', 'One cumulative transfer has to be split by hand.', 'An order already holds the list of swimmers and races.'],
+        ['Order of payment', 'You rebuild it from the transaction dates.', 'The list is already in order of payment, race by race.'],
+        ['Who has not paid yet', 'You compare the FIN list with the transfers and write to each club.', 'There is a list of who is missing, with the reminder ready.'],
+        ['Limit of 250 entries', 'You count the payments received.', 'The count is automatic and the race closes at the limit.'],
+    ],
+    'ch_status_title' => 'What already works in this demo',
+    'ch_status' => [
+        ['Card payment', 'It works, with test cards. Up to ten swimmers per order.'],
+        ['Places left and closing at 250', 'It works on card payments made in the demo.'],
+        ['Bank transfer with QR code', 'The code is generated in front of you, in the format banking apps read. The IBAN is made up.'],
+        ['Matching with the bank statement', 'It is a simulation with sample transactions. In the final system you load the file from your bank.'],
+        ['Reminders', 'You see the message text, but no email is sent.'],
+        ['Check against the FIN portal', 'It is not connected automatically: you export the list and compare it yourselves, as today.'],
+    ],
+    'ch_next_title' => 'To decide together', 'ch_next' => 'Whether to accept cards as well as transfers, how to inform the clubs and when to open payments for 2027.',
+
+    'ru_title' => 'The rules in brief', 'ru_lead' => 'Summary of the 2026 edition. The official PDF rules prevail.',
+    'ru_blocks' => [
+        ['Who can take part', ['Competitive swimmers: Esordienti A, Ragazzi, Juniores, Cadetti and Seniores.', 'Masters: all categories.', 'A FIN open water licence is required, to be shown at check-in.', 'Foreign swimmers provide the documents listed in the rules.']],
+        ['Entries and fees', ['Clubs enter their swimmers on the national FIN portal.', 'The fee is €30 for one race and €45 for the combined entry.', 'Each race accepts 250 entries, with priority by order of payment.', 'The fee is due even in case of absence and is not refunded.']],
+        ['In the water', ['Masters wear a safety buoy.', 'FIN rules apply to swimsuits, wetsuits and time limits.', 'The two chip bracelets must be returned at the finish: each lost or damaged bracelet costs €20.', 'If sea conditions do not allow the race, an authorised alternative course is used, otherwise the race is cancelled.']],
+        ['Prizes', ['First three overall, men and women, for competitive swimmers and masters.', 'First three of each category, men and women, for competitive swimmers and masters.']],
+    ],
+    'ru_pdf4' => '4 km rules (PDF, Italian)', 'ru_pdfm' => 'Mile rules (PDF, Italian)',
+
+    'contact_title' => 'Contact', 'contact_lead' => 'For entries and fees, write to the Water Sun race office.', 'contact_org' => 'ASD Water Sun Comiso', 'contact_address' => 'Viale Europa 2, 97013 Comiso (RG), Italy', 'contact_email' => 'watersun@tiscali.it', 'contact_circuit' => 'Official page of the race',
+    'privacy_title' => 'Privacy', 'privacy_text' => 'This is a demonstration website. Do not enter your personal details: use made-up names and a Stripe test card. Card orders are deleted automatically, bank transfer orders stay in your browser only. No email is sent.',
+    'footer_org' => 'Organiser', 'footer_pages' => 'Pages', 'footer_circuit' => 'The race is part of the Grand Prix Sicilia Openwater.', 'footer_demo' => 'Demo by Produce a Value. This is not the official website of the event.',
+
+    'races' => [
+        '4km' => ['name' => '4 km', 'trophy' => 'Trofeo Water Sun', 'line' => 'Two laps of the 2,000 metre course.', 'distance' => '4,000 m', 'laps' => '2', 'start' => '10:00', 'image' => 'percorso-4km.webp', 'photo' => 'mare.webp', 'program' => [0],
+            'description' => 'The middle-distance race starts in the morning. The course is a 2,000 metre triangle swum twice, with a 30 metre finish funnel. Your time counts when your hand touches the floating board.'],
+        'miglio' => ['name' => 'Nautical mile', 'trophy' => 'Trofeo Sabir', 'line' => 'One 1,852 metre lap.', 'distance' => '1,852 m', 'laps' => '1', 'start' => '15:00', 'image' => 'percorso-miglio.webp', 'photo' => 'partenza.webp', 'program' => [1],
+            'description' => 'The sprint race takes place in the afternoon. It is a single lap of the buoy triangle, finishing in front of the Sabir Beach Club with a hand on the floating board.'],
+        'combinata' => ['name' => 'Combined entry', 'trophy' => '4 km and mile', 'line' => 'Both races on the same day.', 'distance' => '5,852 m', 'laps' => '2 and 1', 'start' => '10:00 and 15:00', 'image' => 'percorso-4km.webp', 'photo' => 'arrivo.webp', 'program' => [0, 1],
+            'description' => 'One fee to swim the 4 km in the morning and the mile in the afternoon. It includes the pasta party, reserved for those who swim both.'],
+    ],
+
+    'js' => [
+        'races' => ['4km' => '4 km', 'miglio' => 'Mile', 'combinata' => 'Combined'],
+        'sample_team' => 'Sample Swim Ragusa', 'you' => 'your order',
+        'expected' => 'Fees due', 'received' => 'Received', 'missing' => 'Outstanding', 'confirmed4' => 'Confirmed 4 km', 'confirmedM' => 'Confirmed mile', 'of' => 'of',
+        'statement' => 'Bank statement transactions', 'date' => 'Credited', 'payer' => 'Payer', 'reason' => 'Reference', 'amount' => 'Amount', 'result' => 'Result',
+        'statement_empty' => 'There is no bank statement yet. Load the sample one to see the matching.',
+        'matched' => 'Matched to', 'short' => 'Amount lower than due', 'noref' => 'Reference without code',
+        'checks' => 'To be checked', 'checks_none' => 'There is nothing to check.',
+        'check_short' => ':team paid :paid instead of :due. :diff is missing.', 'check_short_btn' => 'Ask for the difference', 'check_short_done' => 'Request ready for :team: :diff missing, reference :ref.',
+        'check_noref' => 'Transfer of :paid from :payer, without a code. The unpaid order with the same amount belongs to :team.', 'check_noref_btn' => 'Match to :team',
+        'paid_list' => 'Paid, in order of payment', 'position' => 'No.', 'athlete' => 'Swimmer', 'team' => 'Club', 'race' => 'Race', 'via' => 'Payment', 'card' => 'Card', 'transfer' => 'Transfer',
+        'waiting' => 'Waiting for payment', 'waiting_none' => 'Everyone has paid.', 'athletes' => 'swimmers', 'athlete_one' => 'swimmer', 'remind' => 'Prepare the reminder',
+        'reminder' => 'Hello, :due is still outstanding for :team (:n). Please use the reference :ref for your transfer. Places follow the order of payment.',
+        'filter' => 'Show', 'all_races' => 'All races', 'filter4' => '4 km', 'filterM' => 'Mile', 'partial' => 'still to pay',
+        'summary' => ':ok transfers out of :all matched by themselves. To be checked by hand: :ko.',
+        'csv_name' => 'paid-donnalucata-openwater',
+    ],
+];
