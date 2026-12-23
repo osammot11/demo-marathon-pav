@@ -45,3 +45,13 @@
     </section>
 </main>
 @endsection
+
+@section('bar')
+@php
+    $live = require base_path('demos/strafexpedition-winter/support.php');
+    $when = $live['days'] > 1 ? __($translationKey.'bar_days', ['n' => $live['days']]) : __($translationKey.($live['days'] === 1 ? 'bar_tomorrow' : 'bar_today'));
+@endphp
+@if($live['days'] >= 0)
+<aside class="next-bar" aria-label="{{ __($translationKey.'bar_label') }}"><p>{{ __($translationKey.'bar_text') }} <span>{{ $when }}</span></p><a class="button button-small" href="{{ route($routePrefix.'page', ['demo' => $demoSlug, 'page' => 'societa']) }}">{{ __($translationKey.'hero_cta') }}</a></aside>
+@endif
+@endsection

@@ -10,7 +10,10 @@ return [
     'hero_lead' => 'On Sunday 7 February 2027, runners meet in Gallio for 10 and 20 km on the snow of the Altopiano dei 7 Comuni.',
     'hero_cta' => 'Enter your club', 'hero_cta2' => 'Individual entry',
 
-    'fees_title' => 'Entry fees',
+    'bar_label' => 'Next race', 'bar_text' => 'Gallio, 7 February 2027', 'bar_days' => 'in :n days', 'bar_tomorrow' => 'tomorrow', 'bar_today' => 'today',
+    'end_dim' => 'Sunday 7 February 2027', 'end_title' => 'See you in Gallio',
+
+    'fees_title' => 'Fees',
     'fees_lead' => 'Clubs with at least 12 entries in total, across both distances, pay the reduced fee if they enter by 24 January.',
     'fees_race' => 'Distance', 'fees_early' => 'Individual, by 24 January', 'fees_late' => 'Individual, from 25 January', 'fees_club' => 'Club, by 24 January',
     'fees_included' => 'The fee covers a bib with timing chip, a gift, medical assistance, aid stations, changing rooms with hot showers and the pasta party in the sports hall.',

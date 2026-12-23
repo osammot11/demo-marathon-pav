@@ -40,6 +40,7 @@ return (function (): array {
         'price' => $fees[$early ? 'early' : 'late'],
         'club_min' => 12,
         'race_day' => '2027-02-07',
+        'days' => (int) $now->setTime(0, 0)->diff(new DateTimeImmutable('2027-02-07', $tz))->format('%r%a'),
         'cap' => $cap,
         'left' => max(0, $cap - $taken),
     ];

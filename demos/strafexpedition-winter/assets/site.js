@@ -30,3 +30,17 @@ document.addEventListener('DOMContentLoaded', () => {
   form.addEventListener('change', relax);
   form.addEventListener('click', () => setTimeout(relax, 0));
 });
+
+// Barra con la prossima gara: resta nascosta finché si vedono i pulsanti dell'apertura e quando si arriva in fondo.
+(function () {
+  var bar = document.querySelector('.next-bar');
+  var hero = document.querySelector('.hero, .page-hero');
+  var end = document.querySelector('.ending, .site-footer');
+  if (!bar || !hero) return;
+  function update() {
+    bar.hidden = hero.getBoundingClientRect().bottom > 120 || (end && end.getBoundingClientRect().top < window.innerHeight);
+  }
+  update();
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+})();

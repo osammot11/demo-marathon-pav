@@ -10,7 +10,10 @@ return [
     'hero_lead' => 'Domenica 7 febbraio 2027 a Gallio si corre sulla neve dell’Altopiano dei 7 Comuni, su percorsi di 10 e 20 km.',
     'hero_cta' => 'Iscrivi la società', 'hero_cta2' => 'Iscrizione singola',
 
-    'fees_title' => 'Quote di iscrizione',
+    'bar_label' => 'Prossima gara', 'bar_text' => 'Gallio, 7 febbraio 2027', 'bar_days' => 'tra :n giorni', 'bar_tomorrow' => 'domani', 'bar_today' => 'oggi',
+    'end_dim' => 'Domenica 7 febbraio 2027', 'end_title' => 'Ci vediamo a Gallio',
+
+    'fees_title' => 'Quote',
     'fees_lead' => 'Le società con almeno 12 iscritti in totale, sommando le due distanze, pagano la quota ridotta se si iscrivono entro il 24 gennaio.',
     'fees_race' => 'Distanza', 'fees_early' => 'Singoli, entro il 24 gennaio', 'fees_late' => 'Singoli, dal 25 gennaio', 'fees_club' => 'Società, entro il 24 gennaio',
     'fees_included' => 'La quota comprende pettorale con chip, gadget, assistenza medica, ristori sul percorso, spogliatoi e docce calde, pasta party in palestra.',

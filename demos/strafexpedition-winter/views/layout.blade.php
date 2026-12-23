@@ -8,12 +8,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="{{ $t('meta_description') }}">
     <meta name="robots" content="noindex, nofollow">
-    <meta name="theme-color" content="#d80f1c">
+    <meta name="theme-color" content="#0f0f0f">
     <title>@yield('title', $title)</title>
     <link rel="icon" type="image/svg+xml" href="{{ $registry->assetUrl($demo, 'favicon.svg') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ $registry->assetUrl($demo, 'site.css') }}">
     <script src="{{ $registry->assetUrl($demo, 'site.js') }}" defer></script>
     @yield('scripts')
@@ -45,6 +45,7 @@
         <a href="{{ $pageUrl('contatti') }}">{{ $t('nav_contact') }}</a>
     </nav>
     @yield('content')
+    @yield('bar')
     <footer class="site-footer"><div class="container footer-grid">
         <img src="{{ $registry->assetUrl($demo, 'images/logo.webp') }}" width="718" height="438" alt="StrafeXpedition Winter" loading="lazy">
         <div><h2>{{ $t('footer_org') }}</h2><p>{{ $t('contact_org') }}</p><p>{{ $t('contact_place') }}</p><p><a href="https://www.strafexpedition.it/strafexpedition-winter-ghel/" target="_blank" rel="noopener">{{ $t('contact_site') }}</a></p></div>
