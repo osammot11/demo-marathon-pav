@@ -19,14 +19,14 @@
         </div>
     </div></section>
 
-    <section class="section container club-block">
+    <section class="on-blue"><div class="section container club-block">
         <h2>{{ $t('club_title') }}</h2>
         <div class="club-cols">
             <div><p class="club-lead">{{ $t('club_lead') }}</p>
                 <div class="actions"><a class="button" href="{{ $pageUrl('societa') }}">{{ $t('club_cta') }}</a><a class="button button-line" href="{{ $pageUrl('segreteria') }}">{{ $t('club_cta2') }}</a></div></div>
             <ol>@foreach($t('club_steps') as $step)<li><h3>{{ $step[0] }}</h3><p>{{ $step[1] }}</p></li>@endforeach</ol>
         </div>
-    </section>
+    </div></section>
 
     <section class="courses" id="percorsi" aria-label="{{ $t('races_title') }}">
         @foreach(['10k' => $races['10k'], '20k' => $races['20k']] as $slug => $r)
@@ -68,11 +68,11 @@
         <div class="faq">@foreach($t('faq') as $item)<details><summary>{{ $item[0] }}</summary><p>{{ $item[1] }}</p></details>@endforeach</div>
     </section>
 
-    <section class="ending container">
+    <section class="ending on-blue"><div class="container">
         <p class="ending-date">{{ $t('end_dim') }}</p>
         <h2>{{ $t('end_title') }}</h2>
         <div class="actions"><a class="button" href="{{ $pageUrl('societa') }}">{{ $t('hero_cta') }}</a><a class="button button-line" href="{{ route($routePrefix.'registration', ['demo' => $demoSlug, 'race' => '10k']) }}">{{ $t('hero_cta2') }}</a></div>
-    </section>
+    </div></section>
 </main>
 @endsection
 

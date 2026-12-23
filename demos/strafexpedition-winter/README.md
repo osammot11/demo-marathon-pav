@@ -26,7 +26,7 @@ URL: `/strafexpedition-winter` e `/strafexpedition-winter/en`.
 - **Date:** la quota società vale fino al 24 gennaio 2027. In `/societa` si può scegliere "entro il 24" o "dal 25 gennaio". Il modulo singolo cambia quota da solo. `STRAFEX_DEMO_NOW=2027-02-01` simula una data.
 - **Tetto unico di 500:** conta le iscrizioni singole pagate nella demo. A 500 il modulo si chiude. Il controllo avviene all'invio, quindi un ordine di più persone inviato con pochi posti liberi può superare il tetto.
 - **Certificato facoltativo all'iscrizione**, come da regolamento (si può consegnare al ritiro del pettorale). `site.js` corregge lo script condiviso, che lo renderebbe obbligatorio.
-- **Grafica:** il riferimento scelto da Tommaso è day1-run.webflow.io (fondo quasi nero, Outfit, titoli grandi, pulsanti bianchi, barra fissa con la prossima gara). Del marchio restano logo, foto e il rosso. Il checkout e la ricevuta sono chiari perché il modulo carta di Stripe è chiaro.
+- **Grafica:** impostazione da day1-run.webflow.io (Outfit, titoli grandi, percorsi affiancati, barra fissa con la prossima gara), colori del marchio StrafeXpedition: rosso, blu e bianco. Entrambe scelte di Tommaso.
 - **Nomi inventati** per atleti e società. L'elenco società resta nel `localStorage` del browser.
 
 ## Da verificare con l'organizzazione

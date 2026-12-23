@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="{{ $t('meta_description') }}">
     <meta name="robots" content="noindex, nofollow">
-    <meta name="theme-color" content="#0f0f0f">
+    <meta name="theme-color" content="#d80f1c">
     <title>@yield('title', $title)</title>
     <link rel="icon" type="image/svg+xml" href="{{ $registry->assetUrl($demo, 'favicon.svg') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
