@@ -16,6 +16,7 @@ return [
     'pages' => [
         'societa' => 'societa',
         'segreteria' => 'segreteria',
+        'circuito' => 'circuito',
         'vostre-richieste' => 'richieste',
         'regolamento' => 'regolamento',
         'contatti' => 'contact',

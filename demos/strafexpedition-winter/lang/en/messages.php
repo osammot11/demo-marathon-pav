@@ -87,6 +87,11 @@ return [
     'of_title' => 'Race office', 'of_lead' => 'What you would see the day after an entry. Clubs and athletes are made up and nothing is saved on the server.',
     'of_csv' => 'Download the timing file', 'of_reset' => 'Start again',
 
+    'ci_title' => 'Series office', 'ci_lead' => 'The UISP Vicenza races in one panel. This is a simulation: clubs, athletes and takings are made up, while fees and rules come from your websites.',
+    'ci_all_csv' => 'Download all entries', 'ci_pick' => 'You are viewing', 'ci_pick_all' => 'All races',
+    'ci_add_title' => 'Add a race', 'ci_add_text' => 'The list has the six races we found on your websites. If one is missing, try adding it.',
+    'ci_add_name' => 'Race name', 'ci_add_place' => 'Place', 'ci_add_date' => 'Date', 'ci_add_cap' => 'Entry limit', 'ci_add_button' => 'Add the race',
+
     'ri_title' => 'Your requests', 'ri_lead' => 'The points raised by UISP Vicenza and where to find them in this demo.',
     'ri_rows' => [
         ['Group entries for clubs', 'One contact enters all the athletes in one go. The club fee starts at the twelfth entry and there is a single payment.', 'societa', 'Try the club entry'],
@@ -99,13 +104,13 @@ return [
     'ri_deal_title' => 'The 2027 agreement',
     'ri_deal' => 'You already have an agreement with Sport Dolomiti for 2027, and this demo does not affect it. It shows how entries could be managed in the future, on the timing you choose.',
     'ri_circuit_title' => 'One panel for the whole series',
-    'ri_circuit' => 'The demo covers StrafeXpedition Winter. The same panel can also manage the other races of the year, such as the Corsa del Trenino, the summer StrafeXpedition and the Vaca Mora. Each race keeps its own fees, entry limit and deadlines.',
+    'ri_circuit' => 'The series panel shows entries, takings and certificates for every race, and from there you open the one you need. Each race keeps its own fees, entry limit and deadlines. Clubs and certificates are shared.', 'ri_circuit_link' => 'Open the series office',
     'ri_status_title' => 'What already works and what is simulated',
     'ri_status' => [
         ['Individual entry', 'Works, with test cards and up to ten people per order.'],
         ['Fees by date and the 500 limit', 'Work on individual entries paid in the demo.'],
         ['Club entry', 'Fee calculation, certificate checks and list import work in the browser. The payment is simulated.'],
-        ['Race office', 'A simulation with sample data, plus the order you have just tried.'],
+        ['Race and series office', 'A simulation with sample data, plus the order you have just tried. Race fees and rules come from your websites.'],
         ['Timing file', 'Downloads as CSV and opens in Excel.'],
         ['Reminders', 'You see the text of the message, but no email is sent.'],
     ],
@@ -147,10 +152,11 @@ return [
         'of_clubs' => 'Clubs and groups', 'club' => 'Club', 'mix' => '10K and 20K', 'rate' => 'Fee applied', 'rate_c' => 'Club', 'rate_s' => 'Individual', 'paid' => 'Paid', 'certs' => 'Certificates in order', 'see' => 'See the athletes', 'you' => 'your order',
         'todo_title' => 'Certificates to fix', 'todo_none' => 'All certificates are in order.', 'todo_text' => 'Runners who do not hand it in by bib pickup move to the non-competitive section, as the rules state.', 'mark' => 'Mark as handed in', 'remind' => 'Prepare the reminder', 'singles' => 'Individual entries',
         'missing' => 'missing', 'expires' => 'expires on :date',
-        'reminder' => 'Hello, some medical certificates for :club need to be completed before StrafeXpedition Winter: :names. You can send them online or hand them in at bib pickup. Without a certificate valid on 7 February 2027, the athlete runs in the non-competitive section.',
-        'reminder_single' => 'Hello :names, the competitive section of StrafeXpedition Winter requires a medical certificate valid on 7 February 2027. You can send it online or hand it in at bib pickup.',
-        'list' => 'Entry list', 'show' => 'Show', 'all' => 'All', 'channel' => 'Channel', 'online' => 'Online', 'shop' => 'Shop', 'category' => 'Category', 'cert' => 'Certificate', 'valid' => 'Valid', 'not_needed' => 'Not required', 'delivered' => 'Handed in', 'open_cat' => 'Open', 'over60' => 'Over 60', 'results' => ':n entries', 'result_one' => 'One entry', 'search' => 'Search by name or club', 'more' => 'Show all :n',
-        'birth_year' => 'Year', 'code' => 'Code', 'csv_name' => 'strafexpedition-winter-timing',
+        'reminder' => 'Hello, some medical certificates for :club need to be completed for :event: :names. You can send them online or hand them in at bib pickup. Without a certificate valid on :date, the athlete runs in the non-competitive section.',
+        'reminder_single' => 'Hello :names, the competitive section of :event requires a medical certificate valid on :date. You can send it online or hand it in at bib pickup.',
+        'list' => 'Entry list', 'show' => 'Show', 'all' => 'All', 'channel' => 'Channel', 'online' => 'Online', 'shop' => 'Shop', 'category' => 'Category', 'cert' => 'Certificate', 'valid' => 'Valid', 'not_needed' => 'Not required', 'delivered' => 'Handed in', 'open_cat' => 'Open', 'results' => ':n entries', 'result_one' => 'One entry', 'search' => 'Search by name or club', 'more' => 'Show all :n',
+        'over' => 'Over :n', 'ev_lead' => 'Clubs and athletes are made up and nothing is saved on the server.', 'ev_prep_lead' => 'The 2027 edition has not been announced yet: this is where you prepare the race before opening entries.', 'ev_rules' => 'Race rules', 'ev_rules_text' => 'Each race keeps its own fees, deadlines and entry limit. The figures come from your published rules.', 'ev_rules_prep' => 'Fees and deadlines of the 2026 edition, to be confirmed for 2027.', 'ev_fee_until' => 'Fee until :date', 'ev_club_from' => 'Clubs from :n entries', 'ev_until' => 'until :date', 'ev_club_note' => 'Until :date the individual fee is lower than the club fee: the panel applies the cheaper one.', 'ev_cap' => 'Entry limit', 'ev_cap_none' => 'Not stated in the rules', 'ci_open' => 'Open races', 'ci_races' => 'The races', 'ci_race' => 'Race', 'ci_date' => 'Date', 'ci_state' => 'Entries status', 'ci_is_open' => 'Open', 'ci_is_prep' => 'Not open yet', 'ci_no_date' => 'To be set', 'ci_enter' => 'Open the race', 'ci_enter_prep' => 'See the rules', 'ci_clubs' => 'Clubs in the series', 'ci_clubs_text' => 'Each club appears once, with the athletes entered in each race and the total paid.', 'ci_people' => 'People', 'ci_certs' => 'Certificates to renew between races', 'ci_certs_text' => 'A certificate is uploaded once and stays valid for every race until it expires. These athletes are fine for one race, but not for the next.', 'ci_certs_none' => 'No certificates to renew.', 'ci_mark' => 'Mark as renewed', 'ci_expiry' => 'Expiry', 'ci_valid_for' => 'Fine for', 'ci_renew_for' => 'To renew for', 'ci_alone' => 'Individual entry', 'ci_deadlines' => 'Next deadlines', 'ci_dl_fee' => 'Last day before the fee goes up', 'ci_dl_both' => 'Last day for the club fee and before the increase', 'ci_dl_race' => 'Race day, :place', 'ci_remove' => 'Remove', 'ci_added' => ':name added. Fees, distances and rules are set before entries open.', 'ci_need' => 'Enter the name of the race.', 'ci_double' => 'This race is already in the list.', 'ci_csv' => 'series-entries',
+        'birth_year' => 'Year', 'code' => 'Code', 'csv_name' => 'timing',
         'paste_sample' => "Cimalta\tDario\tM\t14/03/1979\t20\t30/09/2027\nAbetini\tSofia\tF\t02/11/1991\t10\t\nSentieri\tMauro\tM\t31/02/1985\t10\t15/05/2027",
     ],
 ];

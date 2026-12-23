@@ -8,6 +8,7 @@ URL: `/strafexpedition-winter` e `/strafexpedition-winter/en`.
 1. `/societa`: si parte da 11 atleti inventati. Aggiungendone uno la quota passa a quella società per tutti. "Incolla da Excel" ha un elenco di esempio con una riga sbagliata.
 2. Pagamento simulato e ricevuta unica.
 3. `/segreteria`: l'ordine appena provato compare tra le società. Certificati da sistemare, promemoria, file CSV per il cronometraggio.
+4. `/circuito`: tutte le gare in un pannello, con totali, scadenze, società e certificati in comune. Da qui si apre ogni gara (`/segreteria?gara=...`).
 4. `/vostre-richieste`: i punti della mail e lo stato di ogni funzione.
 
 ## Richieste della mail
@@ -21,6 +22,9 @@ URL: `/strafexpedition-winter` e `/strafexpedition-winter/en`.
 | Costi, commissioni, assistenza | nel preventivo | Nessun prezzo di Produce a Value nella demo |
 
 ## Scelte da conoscere
+- **Circuito simulato:** iscritti, società e incassi sono inventati da `assets/dati.js`. Date, quote, tetti e categorie stanno in `circuito.php` e vengono dai siti ufficiali (dicembre 2026). Un certificato rinnovato vale per la stessa persona in tutte le gare.
+- **Sei gare, non sette:** Franco Morello parla di sette eventi, sui siti ne risultano sei. Il settimo non è stato inventato: si può aggiungere dal pannello. Per StrafeXpedition estiva, Vaca Mora e Drago Vaia Trail non c'è ancora una data 2027, quindi si vedono solo le regole 2026.
+- **La Vicenza Est Run:** fino al 31/12/2026 la quota individuale (10 e 15 €) è più bassa di quella società (17 e 15 €), quindi il pannello applica la individuale.
 - **Perché la società è simulata:** il checkout condiviso accetta al massimo 10 partecipanti e non ha una quota di gruppo. La quota società parte da 12.
 - **Accordo con Sport Dolomiti:** vale per tutto il 2027. La demo parla di gestione futura e rimanda alle iscrizioni ufficiali.
 - **Date:** la quota società vale fino al 24 gennaio 2027. In `/societa` si può scegliere "entro il 24" o "dal 25 gennaio". Il modulo singolo cambia quota da solo. `STRAFEX_DEMO_NOW=2027-02-01` simula una data.

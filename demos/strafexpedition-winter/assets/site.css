@@ -114,6 +114,14 @@ input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:3px sol
 .todo-block{margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}.todo-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}.todo-head h3{font-size:22px}.todo-block ul{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 64px}.todo-block li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;padding:4px 0;color:var(--soft)}.message{background:var(--panel);padding:18px 20px;margin-top:16px;max-width:860px}
 .list-filters{display:grid;grid-template-columns:1.2fr .7fr 1.4fr;gap:18px;margin-top:28px}.list-count{margin-top:26px}.list-count+.office-table{margin-top:14px}.list-more{margin-top:26px}
 
+/* circuito */
+.event-picker{margin-bottom:44px}.event-picker label{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;color:var(--soft)}.event-picker select{width:auto;min-width:270px;margin-top:0;border-color:var(--blue);color:var(--blue);font-weight:500}
+.facts-circuit{grid-template-columns:repeat(4,1fr);margin-top:56px}.facts-circuit>div{padding-top:20px;padding-bottom:20px}.facts-circuit dd{font-size:46px;font-weight:500;letter-spacing:-.045em;line-height:1.1;color:var(--blue)}
+.is-races td,.is-shared td{font-size:18px;color:var(--text)}.is-races tbody th{font-size:21px;line-height:1.25;letter-spacing:-.015em}.is-races small{display:block;margin-top:4px;font-size:15px;font-weight:400;letter-spacing:0;color:var(--soft)}
+.deadline-rows{margin-top:28px}.deadline-rows dd strong{display:block;font-weight:500;color:var(--text)}
+.add-race{display:grid;grid-template-columns:1.6fr 1.3fr 1fr .8fr auto;gap:18px;align-items:end;margin-top:28px}.add-race .button{min-height:50px}
+[data-rules] .status-rows{margin-top:28px}
+
 /* iscrizione singola (partial condiviso) */
 .registration-page{padding:100px 0 130px}
 .registration-layout{display:grid;grid-template-columns:1.8fr 1fr;gap:80px;align-items:start;margin-top:60px}.registration-layout aside h2{font-size:30px;line-height:1.1}.registration-layout aside h2:not(:first-child){margin-top:56px}.registration-layout aside p{margin-top:14px;color:var(--soft)}.registration-layout aside .button{margin-top:22px}
@@ -143,14 +151,14 @@ input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:3px sol
 @media(max-width:940px){.mobile-nav{position:sticky;top:68px;z-index:29;max-height:calc(100svh - 68px);overflow-y:auto}.desktop-nav{display:none}.menu-toggle{display:flex}.header-row{gap:12px}
 .todo-block ul,.club-cols,.split,.race-detail,.registration-layout,.club-layout,.fee-notes,.hero-foot{grid-template-columns:minmax(0,1fr)}.club-cols,.split,.race-detail,.registration-layout,.club-layout{gap:48px}.fee-notes{gap:16px}
 .course{padding:56px 20px 44px}.course h2{margin-top:80px}.course .facts{margin-top:60px}
-.facts-wide,.facts-office{grid-template-columns:repeat(3,1fr)}.club-fields{grid-template-columns:1fr 1fr}
+.facts-wide,.facts-office{grid-template-columns:repeat(3,1fr)}.facts-circuit{grid-template-columns:1fr 1fr}.add-race{grid-template-columns:1fr 1fr}.club-fields{grid-template-columns:1fr 1fr}
 .order-box{position:static;scroll-margin-top:90px}.order-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;bottom:0;margin:32px -20px 0;padding:12px 20px;background:#fff;border-top:2px solid var(--blue);z-index:20}.order-bar strong{font-size:28px;font-weight:500;letter-spacing:-.04em}.order-bar span{font-size:15px;color:var(--soft);margin-left:6px}
 .office-table thead{display:none}.office-table,.office-table tbody,.office-table tr,.office-table th,.office-table td{display:block}.office-table tbody{border-top:1px solid var(--line)}.office-table tr{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 16px;padding:18px 0;border-bottom:1px solid var(--line)}.office-table tbody :is(th,td){border:0;padding:0}.office-table tbody th{grid-column:1/-1;font-size:20px}.office-table td{color:var(--text)}.office-table td::before{content:attr(data-label);display:block;font:400 11px/1.5 var(--mono);text-transform:uppercase;color:var(--soft)}.office-table td[data-label='']{grid-column:1/-1}.office-table td[data-label='']::before{display:none}.office-table tr.is-own{background:var(--panel);padding-inline:12px}.office-table .is-own th{padding-left:0}}
 @media(max-width:640px){body{font-size:17px}.lead,.hero-lead{font-size:19px}.club-lead,.big-word p{font-size:22px}.section{padding-top:84px;padding-bottom:84px}.header-row{height:62px}.mobile-nav{top:62px;max-height:calc(100svh - 62px)}.brand{padding:0 8px}.brand img{width:76px}.header-actions{gap:2px}.header-actions .button{padding:10px;font-size:15px;white-space:nowrap}.lang-link{padding:10px 8px}
 .hero{min-height:calc(100svh - 120px);padding:90px 0 104px;background-position:0 0,88% 60%}.hero .button-line{background:#fff}.hero h1{font-size:clamp(34px,12.4vw,76px)}
 .next-bar{left:12px;right:12px;bottom:12px;justify-content:space-between;gap:12px;font-size:15px;line-height:1.3}.next-bar span{display:block;margin-left:0}.next-bar .button{white-space:nowrap}
 .courses{grid-template-columns:1fr}.course+.course{border-left:0;border-top:1px solid var(--line)}.course h2{font-size:42vw}.course>p{min-height:0}
-.program,.rule-blocks,.form-grid,.footer-grid,.club-fields,.list-filters{grid-template-columns:minmax(0,1fr)}.program{gap:52px}.rule-blocks{gap:52px}.big-word{min-height:560px;padding:72px 0 44px}
+.program,.rule-blocks,.form-grid,.footer-grid,.club-fields,.list-filters,.add-race{grid-template-columns:minmax(0,1fr)}.event-picker{margin-bottom:32px}.event-picker select{width:100%}.facts-circuit dd{font-size:34px}.program{gap:52px}.rule-blocks{gap:52px}.big-word{min-height:560px;padding:72px 0 44px}
 .fee-table thead{display:none}.fee-table tbody{display:block;border-top:1px solid var(--line)}.fee-table tr{display:grid;grid-template-columns:1fr;padding:20px 0;border-bottom:1px solid var(--line)}.fee-table tbody th,.fee-table td{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:7px 0;border:0}.fee-table td{font-size:28px}.fee-table td::before{content:attr(data-label);font-size:16px;letter-spacing:0;color:var(--soft)}
 .facts-wide,.facts-office{grid-template-columns:1fr 1fr}.facts-wide>div,.facts-office>div{padding-top:14px;padding-bottom:14px}.facts-office dd{font-size:30px}.course .facts dd{font-size:18px}
 .page-hero{padding:84px 0 40px}.page-hero.has-photo{min-height:560px;padding:84px 0 40px}.tool-page,.registration-page{padding-top:76px}.place{padding:260px 0 56px}.status-rows>div{grid-template-columns:1fr;gap:12px}.faq summary{font-size:21px}
@@ -158,3 +166,5 @@ input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:3px sol
 @media(max-width:350px){.header-actions .button{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{body{background:#fff}.demo-banner,.site-header,.mobile-nav,.site-footer,.no-print,.receipt>h1,.receipt>.lead{display:none!important}.tool-page{padding:0}.receipt-paper{margin:0;padding:0}}
+@media(max-width:640px){.office-table.is-renewals tr{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:360px){.page-hero h1,.tool-page h1,.registration-page h1{font-size:38px}}

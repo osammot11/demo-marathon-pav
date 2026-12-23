@@ -91,6 +91,12 @@ return [
     'of_title' => 'Segreteria', 'of_lead' => 'Quello che vedreste voi il giorno dopo un’iscrizione. Società e atleti sono inventati e nulla viene salvato sul server.',
     'of_csv' => 'Scarica il file per il cronometraggio', 'of_reset' => 'Ricomincia',
 
+    // Circuito
+    'ci_title' => 'Segreteria del circuito', 'ci_lead' => 'Le gare di UISP Vicenza in un solo pannello. È una simulazione: società, atleti e incassi sono inventati, mentre quote e regole vengono dai vostri siti.',
+    'ci_all_csv' => 'Scarica tutti gli iscritti', 'ci_pick' => 'State guardando', 'ci_pick_all' => 'Tutte le gare',
+    'ci_add_title' => 'Aggiungi una gara', 'ci_add_text' => 'In elenco ci sono le sei gare che abbiamo trovato sui vostri siti. Se ne manca una, provate ad aggiungerla.',
+    'ci_add_name' => 'Nome della gara', 'ci_add_place' => 'Luogo', 'ci_add_date' => 'Data', 'ci_add_cap' => 'Tetto di iscritti', 'ci_add_button' => 'Aggiungi la gara',
+
     // Le vostre richieste
     'ri_title' => 'Le vostre richieste', 'ri_lead' => 'I punti indicati da UISP Vicenza e dove trovarli in questa demo.',
     'ri_rows' => [
@@ -104,13 +110,13 @@ return [
     'ri_deal_title' => 'L’accordo per il 2027',
     'ri_deal' => 'Per il 2027 avete già un accordo con Sport Dolomiti, e questa demo non lo tocca. Mostra come potrebbe funzionare la gestione delle iscrizioni in futuro, con i tempi che deciderete voi.',
     'ri_circuit_title' => 'Un pannello per tutto il circuito',
-    'ri_circuit' => 'La demo riguarda la StrafeXpedition Winter. Lo stesso pannello può gestire anche le altre gare dell’anno, come la Corsa del Trenino, la StrafeXpedition estiva e la Vaca Mora. Ogni gara mantiene le sue quote, il suo tetto di iscritti e le sue scadenze.',
+    'ri_circuit' => 'Dal pannello del circuito vedete iscritti, incassi e certificati di tutte le gare, poi aprite quella che vi serve. Ogni gara mantiene le sue quote, il suo tetto di iscritti e le sue scadenze. Le società e i certificati, invece, sono in comune.', 'ri_circuit_link' => 'Apri la segreteria del circuito',
     'ri_status_title' => 'Cosa funziona già e cosa è simulato',
     'ri_status' => [
         ['Iscrizione singola', 'Funziona, con carte di prova e fino a dieci persone per ordine.'],
         ['Quote per data e tetto di 500', 'Funzionano sulle iscrizioni singole pagate nella demo.'],
         ['Iscrizione società', 'Calcolo della quota, controllo dei certificati e lettura dell’elenco funzionano nel browser. Il pagamento è simulato.'],
-        ['Segreteria', 'È una simulazione con dati di esempio, a cui si aggiunge l’ordine che avete appena provato.'],
+        ['Segreteria e circuito', 'Sono una simulazione con dati di esempio, a cui si aggiunge l’ordine che avete appena provato. Quote e regole delle gare vengono dai vostri siti.'],
         ['File per il cronometraggio', 'Si scarica in formato CSV e si apre con Excel.'],
         ['Promemoria', 'Si vede il testo del messaggio, ma non parte nessuna email.'],
     ],
@@ -153,10 +159,11 @@ return [
         'of_clubs' => 'Società e gruppi', 'club' => 'Società', 'mix' => '10K e 20K', 'rate' => 'Quota applicata', 'rate_c' => 'Società', 'rate_s' => 'Individuale', 'paid' => 'Pagato', 'certs' => 'Certificati a posto', 'see' => 'Vedi gli atleti', 'you' => 'il vostro ordine',
         'todo_title' => 'Certificati da sistemare', 'todo_none' => 'Tutti i certificati sono a posto.', 'todo_text' => 'Chi non lo consegna entro il ritiro del pettorale passa alla sezione non competitiva, come da regolamento.', 'mark' => 'Segna come consegnato', 'remind' => 'Prepara il promemoria', 'singles' => 'Iscritti singoli',
         'missing' => 'manca', 'expires' => 'scade il :date',
-        'reminder' => 'Buongiorno, per :club ci sono certificati medici da completare prima della StrafeXpedition Winter: :names. Potete inviarli online o consegnarli al ritiro dei pettorali. Senza certificato valido il 7 febbraio 2027 l’atleta corre nella sezione non competitiva.',
-        'reminder_single' => 'Buongiorno :names, per la sezione competitiva della StrafeXpedition Winter serve un certificato medico valido il 7 febbraio 2027. Puoi inviarlo online o consegnarlo al ritiro del pettorale.',
-        'list' => 'Elenco iscritti', 'show' => 'Mostra', 'all' => 'Tutti', 'channel' => 'Canale', 'online' => 'Online', 'shop' => 'Negozio', 'category' => 'Categoria', 'cert' => 'Certificato', 'valid' => 'Valido', 'not_needed' => 'Non richiesto', 'delivered' => 'Consegnato', 'open_cat' => 'Assoluti', 'over60' => 'Over 60', 'results' => ':n iscritti', 'result_one' => 'Un iscritto', 'search' => 'Cerca per nome o società', 'more' => 'Mostra tutti i :n',
-        'birth_year' => 'Anno', 'code' => 'Codice', 'csv_name' => 'strafexpedition-winter-cronometraggio',
+        'reminder' => 'Buongiorno, per :club ci sono certificati medici da completare per :event: :names. Potete inviarli online o consegnarli al ritiro dei pettorali. Senza un certificato valido il :date l’atleta corre nella sezione non competitiva.',
+        'reminder_single' => 'Buongiorno :names, per correre la sezione competitiva di :event serve un certificato medico valido il :date. Puoi inviarlo online o consegnarlo al ritiro del pettorale.',
+        'list' => 'Elenco iscritti', 'show' => 'Mostra', 'all' => 'Tutti', 'channel' => 'Canale', 'online' => 'Online', 'shop' => 'Negozio', 'category' => 'Categoria', 'cert' => 'Certificato', 'valid' => 'Valido', 'not_needed' => 'Non richiesto', 'delivered' => 'Consegnato', 'open_cat' => 'Assoluti', 'results' => ':n iscritti', 'result_one' => 'Un iscritto', 'search' => 'Cerca per nome o società', 'more' => 'Mostra tutti i :n',
+        'over' => 'Over :n', 'ev_lead' => 'Società e atleti sono inventati e nulla viene salvato sul server.', 'ev_prep_lead' => 'L’edizione 2027 non è ancora annunciata: qui preparate la gara prima di aprire le iscrizioni.', 'ev_rules' => 'Regole della gara', 'ev_rules_text' => 'Ogni gara mantiene le sue quote, le sue scadenze e il suo tetto. I dati vengono dal vostro regolamento.', 'ev_rules_prep' => 'Quote e scadenze dell’edizione 2026, da confermare per il 2027.', 'ev_fee_until' => 'Quota fino al :date', 'ev_club_from' => 'Società da :n iscritti', 'ev_until' => 'fino al :date', 'ev_club_note' => 'Fino al :date la quota individuale è più bassa di quella società: il pannello applica la più conveniente.', 'ev_cap' => 'Tetto di iscritti', 'ev_cap_none' => 'Non indicato nel regolamento', 'ci_open' => 'Gare aperte', 'ci_races' => 'Le gare', 'ci_race' => 'Gara', 'ci_date' => 'Data', 'ci_state' => 'Iscrizioni', 'ci_is_open' => 'Aperte', 'ci_is_prep' => 'Da aprire', 'ci_no_date' => 'Da definire', 'ci_enter' => 'Apri la gara', 'ci_enter_prep' => 'Vedi le regole', 'ci_clubs' => 'Società del circuito', 'ci_clubs_text' => 'Ogni società compare una volta sola, con gli atleti iscritti a ciascuna gara e il totale pagato.', 'ci_people' => 'Persone', 'ci_certs' => 'Certificati da rinnovare tra una gara e l’altra', 'ci_certs_text' => 'Il certificato si carica una volta e resta valido per tutte le gare fino alla scadenza. Questi atleti sono a posto per una gara, ma non per quella dopo.', 'ci_certs_none' => 'Nessun certificato da rinnovare.', 'ci_mark' => 'Segna come rinnovato', 'ci_expiry' => 'Scadenza', 'ci_valid_for' => 'A posto per', 'ci_renew_for' => 'Da rinnovare per', 'ci_alone' => 'Iscrizione singola', 'ci_deadlines' => 'Prossime scadenze', 'ci_dl_fee' => 'Ultimo giorno prima dell’aumento della quota', 'ci_dl_both' => 'Ultimo giorno per la quota società e prima dell’aumento', 'ci_dl_race' => 'Giorno della gara, :place', 'ci_remove' => 'Togli', 'ci_added' => ':name aggiunta. Prima di aprire le iscrizioni si impostano quote, distanze e regole.', 'ci_need' => 'Scrivete il nome della gara.', 'ci_double' => 'Questa gara è già in elenco.', 'ci_csv' => 'circuito-iscritti',
+        'birth_year' => 'Anno', 'code' => 'Codice', 'csv_name' => 'cronometraggio',
         'paste_sample' => "Cimalta\tDario\tM\t14/03/1979\t20\t30/09/2027\nAbetini\tSofia\tF\t02/11/1991\t10\t\nSentieri\tMauro\tM\t31/02/1985\t10\t15/05/2027",
     ],
 ];

@@ -27,7 +27,7 @@
             <a href="{{ $homeUrl }}#percorsi">{{ $t('nav_races') }}</a>
             <a href="{{ $homeUrl }}#programma">{{ $t('nav_program') }}</a>
             <a href="{{ $pageUrl('regolamento') }}">{{ $t('nav_rules') }}</a>
-            <a href="{{ $pageUrl('segreteria') }}">{{ $t('nav_office') }}</a>
+            <a href="{{ $pageUrl('circuito') }}">{{ $t('nav_office') }}</a>
         </nav>
         <div class="header-actions">
             <a class="lang-link" href="{{ $switchUrl }}" aria-label="{{ $t('language_label') }}">{{ $locale === 'en' ? 'IT' : 'EN' }}</a>
@@ -41,7 +41,7 @@
         <a href="{{ $homeUrl }}#percorsi">{{ $t('nav_races') }}</a>
         <a href="{{ $homeUrl }}#programma">{{ $t('nav_program') }}</a>
         <a href="{{ $pageUrl('regolamento') }}">{{ $t('nav_rules') }}</a>
-        <a href="{{ $pageUrl('segreteria') }}">{{ $t('nav_office') }}</a>
+        <a href="{{ $pageUrl('circuito') }}">{{ $t('nav_office') }}</a>
         <a href="{{ $pageUrl('contatti') }}">{{ $t('nav_contact') }}</a>
     </nav>
     @yield('content')
@@ -51,7 +51,7 @@
         <div><h2>{{ $t('footer_org') }}</h2><p>{{ $t('contact_org') }}</p><p>{{ $t('contact_place') }}</p><p><a href="https://www.strafexpedition.it/strafexpedition-winter-ghel/" target="_blank" rel="noopener">{{ $t('contact_site') }}</a></p></div>
         <div><h2>{{ $t('footer_pages') }}</h2><ul>
             <li><a href="{{ $pageUrl('societa') }}">{{ $t('nav_club') }}</a></li>
-            <li><a href="{{ $pageUrl('segreteria') }}">{{ $t('nav_office') }}</a></li>
+            <li><a href="{{ $pageUrl('circuito') }}">{{ $t('nav_office') }}</a></li>
             <li><a href="{{ $pageUrl('vostre-richieste') }}">{{ $t('ri_title') }}</a></li>
             <li><a href="{{ $pageUrl('regolamento') }}">{{ $t('nav_rules') }}</a></li>
             <li><a href="{{ $pageUrl('contatti') }}">{{ $t('nav_contact') }}</a></li>
