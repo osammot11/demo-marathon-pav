@@ -1,0 +1,69 @@
+@extends($demoViewNamespace.'::layout')
+
+@section('content')
+@php
+    $registry = app(\App\Services\DemoRegistry::class);
+    $t = fn ($key) => __($translationKey.$key);
+    $live = require base_path('demos/strafexpedition-winter/support.php');
+    $pageUrl = fn ($page) => route($routePrefix.'page', ['demo' => $demoSlug, 'page' => $page]);
+    $raceUrl = fn ($slug) => route($routePrefix.'race', ['demo' => $demoSlug, 'race' => $slug]);
+    $img = fn ($f) => $registry->assetUrl($demo, 'images/'.$f);
+    $eur = fn ($v) => $locale === 'en' ? '€'.number_format($v, 0) : number_format($v, 0).' €';
+@endphp
+<main id="content">
+    <section class="hero" style="--photo:url('{{ $img('hero.webp') }}')"><div class="container">
+        <h1>{{ $t('hero_title') }}</h1>
+        <p class="hero-lead">{{ $t('hero_lead') }}</p>
+        <div class="actions"><a class="button" href="{{ $pageUrl('societa') }}">{{ $t('hero_cta') }}</a><a class="button button-line" href="{{ route($routePrefix.'registration', ['demo' => $demoSlug, 'race' => '10k']) }}">{{ $t('hero_cta2') }}</a></div>
+    </div></section>
+
+    <section class="club-band"><div class="container club-grid">
+        <div>
+            <h2>{{ $t('club_title') }}</h2>
+            <p class="club-lead">{{ $t('club_lead') }}</p>
+            <div class="actions"><a class="button button-white" href="{{ $pageUrl('societa') }}">{{ $t('club_cta') }}</a><a class="button button-ghost" href="{{ $pageUrl('segreteria') }}">{{ $t('club_cta2') }}</a></div>
+        </div>
+        <ol>@foreach($t('club_steps') as $step)<li><h3>{{ $step[0] }}</h3><p>{{ $step[1] }}</p></li>@endforeach</ol>
+    </div></section>
+
+    <section class="section container" id="quote">
+        <div class="split-head"><h2>{{ $t('fees_title') }}</h2><p>{{ $t('fees_lead') }}</p></div>
+        <table class="fee-table"><thead><tr><th>{{ $t('fees_race') }}</th><th>{{ $t('fees_early') }}</th><th>{{ $t('fees_late') }}</th><th>{{ $t('fees_club') }}</th></tr></thead><tbody>
+            @foreach(['10k', '20k'] as $key)<tr><th scope="row">{{ $races[$key]['short'] }}</th><td data-label="{{ $t('fees_early') }}">{{ $eur($live['fees']['early'][$key]) }}</td><td data-label="{{ $t('fees_late') }}">{{ $eur($live['fees']['late'][$key]) }}</td><td class="is-club" data-label="{{ $t('fees_club') }}">{{ $eur($live['fees']['club'][$key]) }}</td></tr>@endforeach
+        </tbody></table>
+        <div class="fee-notes"><p>{{ $t('fees_included') }}</p><p>{{ __($translationKey.'fees_left', ['left' => $live['left'], 'cap' => $live['cap']]) }}</p></div>
+    </section>
+
+    <section class="courses" id="percorsi"><h2 class="container">{{ $t('races_title') }}</h2>
+        @foreach(['20k', '10k'] as $slug)
+        @php($r = $races[$slug])
+        <article class="course">
+            <div class="course-photo" style="--photo:url('{{ $img($r['photo']) }}')" role="presentation"></div>
+            <div class="course-text">
+                <h3>{{ $r['short'] }}</h3>
+                <p>{{ $r['line'] }}</p>
+                <dl class="facts">
+                    <div><dt>{{ $t('lbl_start') }}</dt><dd>{{ $r['start'] }}</dd></div>
+                    <div><dt>{{ $t('lbl_climb') }}</dt><dd>{{ $r['climb'] }}</dd></div>
+                    <div><dt>{{ $t('lbl_max') }}</dt><dd>{{ $r['max'] }}</dd></div>
+                    <div><dt>{{ $t('lbl_aid') }}</dt><dd>{{ $r['aid'] }}</dd></div>
+                </dl>
+                <a class="text-link" href="{{ $raceUrl($slug) }}">{{ $t('race_link') }} {{ $r['short'] }}</a>
+            </div>
+        </article>
+        @endforeach
+    </section>
+
+    <section class="section container" id="programma">
+        <h2>{{ $t('program_title') }}</h2>
+        <div class="program">@foreach($t('program') as $day)<div><h3>{{ $day[0] }}</h3><table>@foreach($day[1] as $row)<tr><th scope="row">{{ $row[0] }}</th><td>{{ $row[1] }}</td></tr>@endforeach</table></div>@endforeach</div>
+    </section>
+
+    <section class="place" style="--photo:url('{{ $img('altopiano.webp') }}')"><div class="container"><h2>{{ $t('place_title') }}</h2><p>{{ $t('place_text') }}</p></div></section>
+
+    <section class="section container split">
+        <h2>{{ $t('faq_title') }}</h2>
+        <div class="faq">@foreach($t('faq') as $item)<details><summary>{{ $item[0] }}</summary><p>{{ $item[1] }}</p></details>@endforeach</div>
+    </section>
+</main>
+@endsection
